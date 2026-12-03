@@ -5,7 +5,7 @@ version = "0.1.1"
 [info]
 name = "Anti Bot"
 description = "Kicks spam bots that chat or run commands without finishing the join (host side, LeviLamina Client)"
-tags = []
+tags = ["management"]
 
 [[variants.""]]
 side = "client"
